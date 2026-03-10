@@ -1,0 +1,213 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #fff0f5, #ffe4ec, #fff7fa);
+  min-height: 100vh;
+  color: #6b2f45;
+  overflow-x: hidden;
+}
+
+.container,
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 36px 20px;
+}
+
+.main-card,
+.card {
+  width: 100%;
+  max-width: 950px;
+  background: rgba(255, 255, 255, 0.84);
+  border-radius: 30px;
+  padding: 42px 28px;
+  text-align: center;
+  box-shadow: 0 16px 45px rgba(180, 79, 109, 0.14);
+}
+
+.page {
+  display: none;
+}
+
+.card {
+  max-width: 760px;
+}
+
+.mini-title {
+  margin: 0 0 18px;
+  color: #c05a7a;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  color: #b84f6d;
+  line-height: 1.15;
+}
+
+h2 {
+  margin: 0 0 18px;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: #b84f6d;
+}
+
+.subtitle,
+.card p {
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.subtitle {
+  max-width: 820px;
+  margin: 0 auto 28px;
+}
+
+.section-title {
+  margin: 34px 0 18px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.positive-title {
+  color: #5d87a6;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+button {
+  width: 100%;
+  border: none;
+  border-radius: 18px;
+  padding: 16px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(135deg, #f08cab, #d96b8a);
+  box-shadow: 0 10px 22px rgba(217, 107, 138, 0.22);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.96;
+}
+
+.positive-buttons button,
+.buttons.positive button {
+  background: linear-gradient(135deg, #9fd6f4, #7fbce8);
+  box-shadow: 0 10px 22px rgba(127, 188, 232, 0.24);
+}
+
+.special-wrap {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+.special-button,
+.special {
+  max-width: 360px;
+  background: linear-gradient(135deg, #f8bfd4, #f09abc);
+}
+
+.song-link {
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: none;
+  background: white;
+  color: #c95576;
+  border: 1px solid #efb3c4;
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.song-link:hover {
+  background: #ffeaf1;
+  transform: scale(1.03);
+}
+
+.back-btn {
+  display: block;
+  margin: 20px auto 0;
+  max-width: 180px;
+}
+
+.romantic-detail {
+  margin-top: 22px;
+  color: #9a5670;
+}
+
+.footer-love,
+.footer {
+  margin: 30px 0 0;
+  font-size: 1rem;
+  color: #8c5b6b;
+}
+
+.hearts span {
+  position: fixed;
+  bottom: -30px;
+  font-size: 24px;
+  color: rgba(216, 107, 138, 0.2);
+  animation: floatHearts 12s linear infinite;
+  pointer-events: none;
+}
+
+.hearts span:nth-child(1) { left: 8%; animation-duration: 10s; }
+.hearts span:nth-child(2) { left: 24%; animation-duration: 14s; }
+.hearts span:nth-child(3) { left: 46%; animation-duration: 12s; }
+.hearts span:nth-child(4) { left: 68%; animation-duration: 15s; }
+.hearts span:nth-child(5) { left: 88%; animation-duration: 11s; }
+
+@keyframes floatHearts {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-110vh) scale(1.3);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .buttons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .main-card,
+  .card {
+    padding: 28px 18px;
+    border-radius: 24px;
+  }
+
+  .buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .subtitle,
+  .card p {
+    font-size: 1rem;
+  }
+}
